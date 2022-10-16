@@ -1,3 +1,3 @@
 Welcome to the PlusUltra wiki!
 
-# 準備中。
+# 準備中
